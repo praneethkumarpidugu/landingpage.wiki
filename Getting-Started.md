@@ -61,3 +61,4 @@ Perfect!! Lets create our app, you can name anything you would like in my case I
 ```shell
 python manage.py startapp formatpage
 ```
+please dont confuse with app and project. Purpose of using django is to create a webapplication or webapp. Here formatpage is the subset of our django project "mvp". :dango: 
