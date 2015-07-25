@@ -26,3 +26,10 @@ $cd mvp
 $python manage.py runserver
 ```
 if you copy the development server and paste it in your browser you will notice the first default page.
+GREAT!!
+
+If you could notice in the previous command, you should have seen a message like you unapplied migrations, your app may not work properly until they are applied. So lets roll-up to migrate and synchronize to the database using following command:
+
+```shell
+$python manage.py migrate
+```
