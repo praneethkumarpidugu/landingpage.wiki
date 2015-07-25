@@ -3,3 +3,12 @@ For the novice users, we are going to create the whole project in the virtualenv
 ```shell
 $pip install virtualenv
 ```
+
+create a folder for instance "landing page" and activate the virtual environment:
+
+```shell
+$mkdir landingpage
+$cd landingpage
+$virtualenv .
+$source bin/activate
+```
