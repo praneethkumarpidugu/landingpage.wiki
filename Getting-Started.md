@@ -53,3 +53,5 @@ python manage.py runserver
 GOTO [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin) and enter admin or superuser "username" and "password"
 
 caution: remember you are not going to use this page for your customers or end-users. you will be using internally within your team to manage backend stuff.
+
+If you would like to checkout the authentication and authorization of admin user check out this page [http://127.0.0.1:8000/admin/auth/user/1/](http://127.0.0.1:8000/admin/auth/user/1/)
