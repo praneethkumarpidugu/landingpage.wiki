@@ -2,29 +2,29 @@ For the novice users, we are going to create the whole project in the virtualenv
 
 Open the **terminal**
 ```shell
-$pip install virtualenv
+pip install virtualenv
 ```
 
 create a folder for instance "landing page" and activate the virtual environment:
 
 ```shell
-$mkdir landingpage
-$cd landingpage
-$virtualenv .
-$source bin/activate
+mkdir landingpage
+cd landingpage
+virtualenv .
+source bin/activate
 ```
 
 Now we are going to create django==1.8 and create our project
 
 ```shell
-$pip install django==1.8
-$django-admin.py startproject mvp
+pip install django==1.8
+django-admin.py startproject mvp
 ```
 If you are curious to just test out the project, start the development server as :
 
 ```shell
-$cd mvp
-$python manage.py runserver
+cd mvp
+python manage.py runserver
 ```
 if you copy the development server and paste it in your browser you will notice the first default page.
 GREAT!!
@@ -32,7 +32,7 @@ GREAT!!
 If you could notice in the previous command, you should have seen a message like you unapplied migrations, your app may not work properly until they are applied. So lets roll-up to migrate and synchronize to the database using following command:
 
 ```shell
-$python manage.py migrate
+python manage.py migrate
 ```
 Now we have created the database were we are going to store all our backend stuff. Think it just like a excel sheet or container :dancer: 
 
@@ -41,6 +41,13 @@ If you list out the directory you will notice "db.sqlite3" database. In future i
 The very next step we are going to do is to create our superuser also known as user credentials for admin. 
 
 ```shell
-$python manage.py createsuperuser
+python manage.py createsuperuser
 ```
 enter username, email(not mandatory), password, password(again)
+
+navigate to django admin server:
+
+```shell
+python manage.py runserver
+```
+GOTO [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin) and enter admin or superuser "username" and "password"
