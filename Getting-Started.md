@@ -43,4 +43,4 @@ The very next step we are going to do is to create our superuser also known as u
 ```shell
 $python manage.py createsuperuser
 ```
-enter username, email(not mandatory), password
+enter username, email(not mandatory), password, password(again)
