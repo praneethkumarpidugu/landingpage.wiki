@@ -12,3 +12,17 @@ $cd landingpage
 $virtualenv .
 $source bin/activate
 ```
+
+Now we are going to create django==1.8 and create our project
+
+```shell
+$pip install django==1.8
+$django-admin.py startproject mvp
+```
+If you are curious to just test out the project, start the development server as :
+
+```shell
+$cd mvp
+$python manage.py runserver
+```
+if you copy the development server and paste it in your browser you will notice the first default page.
