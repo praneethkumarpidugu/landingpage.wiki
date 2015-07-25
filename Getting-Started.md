@@ -37,3 +37,10 @@ $python manage.py migrate
 Now we have created the database were we are going to store all our backend stuff. Think it just like a excel sheet or container :dancer: 
 
 If you list out the directory you will notice "db.sqlite3" database. In future if you run into any troubles with the database, you can easily delete it and again perform the migrations.
+
+The very next step we are going to do is to create our superuser also known as user credentials for admin. 
+
+```shell
+$python manage.py createsuperuser
+```
+enter username, email(not mandatory), password
