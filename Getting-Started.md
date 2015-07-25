@@ -33,3 +33,4 @@ If you could notice in the previous command, you should have seen a message like
 ```shell
 $python manage.py migrate
 ```
+Now we have created the database were we are going to store all our backend stuff. Think it just like a excel sheet or container :D
