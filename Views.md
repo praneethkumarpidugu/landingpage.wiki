@@ -1,0 +1,1 @@
+Now from the previous section we are going to add our forms to the views.py
